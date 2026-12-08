@@ -1,0 +1,12 @@
+{
+  "name": "sites-p1-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Minimal site harness that records request headers for an authorized test of our own *.chatgpt.site preview",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
