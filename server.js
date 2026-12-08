@@ -6,7 +6,11 @@
 const http = require('http');
 const fs = require('fs');
 
-const PORT = Number(process.env.PORT || 3000);
+const argPort = (() => {
+  const i = process.argv.indexOf('--port');
+  return i >= 0 ? Number(process.argv[i + 1]) : null;
+})();
+const PORT = Number(process.env.PORT || argPort || 3000);
 const rec = [];
 const seen = new Set();
 
